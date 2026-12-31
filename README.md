@@ -4,7 +4,7 @@
 
 用方向键逐张整理照片与视频，删除先入暂存区，导入时自动查重。
 
-[下载最新版](https://github.com/TrushotSoft/flipix/releases/latest) · [更新日志](./CHANGELOG.md) · [反馈问题](https://github.com/TrushotSoft/flipix/issues) · [全部软件](https://www.qunxiang.com.cn/products/)
+[下载最新版](https://github.com/trushotsoft/flipix/releases/latest) · [更新日志](./CHANGELOG.md) · [反馈问题](https://github.com/trushotsoft/flipix/issues) · [全部软件](https://www.qunxiang.com.cn/products/)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 > 删除先移入被整理文件夹下的 `.flipix-trash` 暂存区，再由「汇总」统一处理；「彻底删除」会直接从磁盘移除文件，无法恢复。
 
-1. 打开[最新版发布页](https://github.com/TrushotSoft/flipix/releases/latest)，在 **Assets** 中下载 `Flipix-setup-1.0.0.exe`，双击运行并按向导完成安装。
+1. 打开[最新版发布页](https://github.com/trushotsoft/flipix/releases/latest)，在 **Assets** 中下载 `Flipix-setup-1.0.0.exe`，双击运行并按向导完成安装。
 2. 启动翻翻相册，点「选择文件夹」，也可将文件夹拖入窗口，或粘贴路径后回车。
 3. 按方向键逐张处理：`↑` 保留，`↓` 删除（移入暂存区），`空格` 跳过，`←` 与 `→` 浏览上一张与下一张；`Ctrl+Z` 撤销上一步。
 4. 整理结束后打开「汇总」，选择「送回收站」「全部还原」或「彻底删除」；跳过项可点「回看跳过项」复查。
@@ -62,7 +62,7 @@
 
 ## 反馈
 
-请在 [Issues](https://github.com/TrushotSoft/flipix/issues) 中注明软件版本、系统版本、操作步骤与报错原文。截图请遮盖照片中的人物与个人信息，勿上传原始文件。
+请在 [Issues](https://github.com/trushotsoft/flipix/issues) 中注明软件版本、系统版本、操作步骤与报错原文。截图请遮盖照片中的人物与个人信息，勿上传原始文件。
 
 ## 许可
 
