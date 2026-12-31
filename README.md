@@ -2,7 +2,7 @@
 
 # 翻翻相册 Flipix
 
-用方向键逐张整理照片与视频，删除先入暂存区，导入时自动查重。
+用方向键逐张整理照片与视频，按下即定去留，支持自动查重与 HEIC、RAW 读取。
 
 [下载最新版](https://github.com/trushotsoft/flipix/releases/latest) · [更新日志](./CHANGELOG.md) · [反馈问题](https://github.com/trushotsoft/flipix/issues) · [全部软件](https://www.qunxiang.com.cn/products/)
 
