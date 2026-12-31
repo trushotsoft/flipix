@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "翻翻相册 Flipix",
+  "version": "1.0.0",
+  "identifier": "com.qunxiang.flipix",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "翻翻相册 Flipix",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 960,
+        "minHeight": 640,
+        "resizable": true,
+        "fullscreen": false,
+        "theme": "Dark",
+        "backgroundColor": "#08090a"
+      }
+    ],
+    "security": {
+      "csp": null,
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "**"
+        ]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "msi",
+      "nsis"
+    ],
+    "category": "Utility",
+    "shortDescription": "键盘驱动的相册清理工具",
+    "publisher": "群像设计工作室",
+    "copyright": "© 群像设计工作室",
+    "icon": [
+      "icons/icon.ico"
+    ]
+  }
+}
